@@ -3,10 +3,10 @@
 export const profile = {
   name: 'Akash Reddy',
   role: 'Senior Full Stack Developer',
-  focus: ['C# / .NET', 'React', 'WPF / MVVM', 'Industrial Automation'],
-  tagline: 'I build software that talks to real machines.',
+  focus: ['C# / .NET', 'React / TypeScript', 'Azure', 'WPF / MVVM'],
+  tagline: 'I build reliable software for complex engineering systems.',
   intro:
-    'Full stack .NET engineer with 4 years 10 months of experience across industrial automation, aerospace test systems, navigation devices and functional safety, from React and WPF user interfaces down to ASP.NET Core APIs, SQL and TCP/IP equipment.',
+    'Senior software engineer with nearly five years of experience building web and desktop software across mining, industrial automation, aerospace, navigation and safety-critical engineering. Currently at Epiroc, working with .NET, React, TypeScript and Azure.',
   location: 'Bengaluru, India',
   email: 'akreddy3339@gmail.com',
   linkedin: 'https://www.linkedin.com/in/akash-reddy-35510721b',
@@ -39,19 +39,19 @@ export const availability = {
 };
 
 export const stats = [
-  { value: '4y 10m', label: 'Professional experience' },
-  { value: '4 domains', label: 'Automation · Aerospace · Navigation · Safety' },
+  { value: '4+ years', label: 'Professional experience' },
+  { value: '5 domains', label: 'Mining · Automation · Aerospace · Navigation · Safety' },
   { value: 'UI → DB', label: 'End-to-end ownership' },
   { value: 'ISO 26262', label: 'Safety-critical exposure' },
 ];
 
 // "At a glance" card for recruiters. Empty values are hidden automatically.
 export const quickFacts = [
-  { label: 'Current role', value: 'Senior Software Engineer · Qusonic Technologies' },
-  { label: 'Experience', value: '4 years 10 months' },
+  { label: 'Current role', value: 'Senior Software Engineer · Epiroc' },
+  { label: 'Experience', value: 'Nearly 5 years' },
   { label: 'Location', value: 'Bengaluru, India' },
   { label: 'Looking for', value: availability.lookingFor },
-  { label: 'Core stack', value: 'C# · .NET 8 · ASP.NET Core · React 18 · WPF · SQL' },
+  { label: 'Core stack', value: 'C# · .NET 10/8 · ASP.NET Core · React · TypeScript · SQL · Azure' },
   { label: 'Notice period', value: availability.noticePeriod },
   { label: 'Work mode', value: availability.workMode },
   { label: 'Education', value: 'B.E. Electronics & Communication · CGPA 8.26' },
@@ -61,7 +61,7 @@ export const quickFacts = [
 export const exploring = ['Agentic AI workflows', 'MCP & A2A', 'Context engineering', 'Azure DevOps CI/CD'];
 
 export const about = [
-  'I work across the whole stack: React and WPF interfaces, ASP.NET Core REST services, real-time SignalR updates, EF Core with PostgreSQL and SQL Server, and TCP/IP integration with equipment on the factory floor.',
+  'I am a Senior Software Engineer at Epiroc, working on engineering software for mining and drilling workflows. My background spans React, TypeScript and WPF interfaces, ASP.NET Core APIs, real-time SignalR updates, SQL databases and industrial equipment integration.',
   'What I enjoy most is reliability: tracing an asynchronous connection-state issue across UI, API, services and equipment layers, keeping an interface responsive under live machine data, and designing code that can be tested without the hardware.',
   'I started in safety-critical engineering (ISO 26262), with traceability, qualification documentation and peer reviews, and I bring that quality mindset to every project. Today I also use AI-assisted engineering for debugging, test design and documentation.',
 ];
@@ -69,11 +69,11 @@ export const about = [
 export const skillGroups = [
   {
     title: 'Backend & C#',
-    items: ['C#', '.NET 8', '.NET Framework', 'ASP.NET Core Web API', 'REST APIs', 'LINQ', 'Generics', 'Delegates & events', 'async/await', 'Task/TPL', 'Middleware', 'Dependency injection'],
+    items: ['C#', '.NET 10', '.NET 8', '.NET Framework', 'ASP.NET Core Web API', 'REST APIs', 'LINQ', 'Generics', 'Delegates & events', 'async/await', 'Task/TPL', 'Middleware', 'Dependency injection'],
   },
   {
     title: 'Frontend & Desktop',
-    items: ['React 18', 'Redux Toolkit', 'Hooks', 'JavaScript', 'HTML5 / CSS3', 'Axios', 'WPF', 'XAML', 'MVVM', 'Data binding', 'ICommand', 'WinForms'],
+    items: ['React 19 / 18', 'TypeScript', 'Redux Toolkit', 'Hooks', 'JavaScript', 'HTML5 / CSS3', 'Axios', 'WPF', 'XAML', 'MVVM', 'Data binding', 'ICommand', 'WinForms'],
   },
   {
     title: 'Architecture & Integration',
@@ -85,7 +85,7 @@ export const skillGroups = [
   },
   {
     title: 'Testing & DevOps',
-    items: ['NUnit', 'Unit & integration testing', 'Code coverage', 'Git', 'Azure DevOps', 'YAML CI/CD', 'Swagger', 'Postman', 'NLog'],
+    items: ['NUnit', 'Unit & integration testing', 'Code coverage', 'Git', 'Azure DevOps', 'Azure', 'YAML CI/CD', 'Swagger', 'Postman', 'NLog'],
   },
   {
     title: 'AI-assisted Engineering',
@@ -95,17 +95,30 @@ export const skillGroups = [
 
 export const experience = [
   {
+    company: 'Epiroc',
+    title: 'Senior Software Engineer',
+    period: '2026 – Present',
+    summary: 'Engineering web applications for drilling and mining workflows.',
+    stack: ['C#', '.NET 10', 'ASP.NET Core', 'React 19', 'TypeScript', 'SQL Server', 'Azure'],
+    points: [
+      'Working on full stack software supporting drilling planning and quality-data workflows.',
+      'Exploring multi-tenant application design and user access management.',
+      'Working with modern .NET and React applications in an Azure-based development environment.',
+    ],
+  },
+  {
     company: 'Qusonic Technologies',
     title: 'Senior Software Engineer',
-    period: 'Oct 2024 – Present',
+    period: 'Oct 2024 – 2026',
     summary: 'Halo Line Automation (ALI): an industrial automation platform.',
     stack: ['C#', '.NET 8', 'React 18', 'SignalR', 'EF Core', 'PostgreSQL'],
     points: [
-      'Develop ASP.NET Core REST services for equipment commands, operator actions, jobs, alarms, events, interlocks and material tracking, with controllers focused on HTTP and services owning business logic.',
+      'Developed ASP.NET Core REST services for equipment commands, operator actions, jobs, alarms, events, interlocks and material tracking, with controllers focused on HTTP and services owning business logic.',
       'Built React/Redux equipment dashboards and operator-control workflows, using REST and SignalR to keep machine state, production data and operator actions in sync in real time.',
       'Implemented SignalR broadcasts with cached-state delivery for newly connected clients, improving consistency between equipment-status services and operator interfaces.',
       'Supported Online/Offline equipment control and TCP/IP / Beckhoff Ethernet communication; traced asynchronous connection-state transitions across UI, API, services and equipment layers.',
       'Delivered load-port door request/cancel/confirm workflows, robot-station validation, equipment-control states, interlocks and event-driven history tracking.',
+      'Took ownership of full stack project features and guided junior developers.',
     ],
   },
   {
@@ -124,6 +137,15 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    name: 'Mining Engineering Software',
+    kind: 'Drilling and quality management web application',
+    role: 'Senior software engineer — current assignment.',
+    description: 'Engineering software supporting drill planning and quality data analysis in the mining domain.',
+    highlights: ['Drilling workflows', 'Engineering data visualization', 'Multi-tenant application development'],
+    stack: ['.NET 10', 'React 19', 'TypeScript', 'SQL Server', 'Azure'],
+    link: '',
+  },
   {
     name: 'Halo Line Automation (ALI)',
     kind: 'Industrial automation platform',
